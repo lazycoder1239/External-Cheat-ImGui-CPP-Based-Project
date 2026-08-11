@@ -58,9 +58,9 @@ static bool checkbox[99] = { false };
 static bool isCapturingKey = false;  // Track if we're waiting for key press
 static int captureStartFrame = -1;   // Debounce: ignore input on start frame
 
-std::string name = skCrypt("GIGA-PREMIUM").decrypt(); // App name
-std::string ownerid = skCrypt("z10dHyqHED").decrypt(); // Account ID
-std::string secret = skCrypt("f67c18d78ecf9d934b70371cb989717238bc92691d45e06ec66537ad8b46dfdd").decrypt(); // Application secret (not used in latest C++ example)
+std::string name = skCrypt("").decrypt(); // App name
+std::string ownerid = skCrypt("").decrypt(); // Account ID
+std::string secret = skCrypt("").decrypt(); // Application secret (not used in latest C++ example)
 std::string version = skCrypt("1.0").decrypt();
 std::string url = skCrypt("https://keyauth.win/api/1.2/").decrypt(); // change if using KeyAuth custom domains feature
 std::string path = skCrypt("").decrypt(); // (OPTIONAL) see tutorial here https://www.youtube.com/watch?v=I9rxt821gMk&t=1s
