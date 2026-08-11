@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="imgui">
+      <UniqueIdentifier>{0587d7a3-f2ce-4d56-b84f-a0005d3bfce6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources">
+      <UniqueIdentifier>{08e36723-ce4f-4cff-9662-c40801cf1acf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AXC-MEMORY">
+      <UniqueIdentifier>{c1332262-e97a-4dc2-9b17-71c22f0a45a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="FONTS">
+      <UniqueIdentifier>{c7a01b68-0d04-47ac-9883-e083d77fa634}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Auth">
+      <UniqueIdentifier>{685de4eb-525e-4de6-92e9-f3d173edc39f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AXC-SECURITY">
+      <UniqueIdentifier>{2bc97721-9c50-4aab-b6b8-60a00b319734}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\imconfig.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imgui.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imgui_internal.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\backends\imgui_impl_win32.h">
+      <Filter>sources</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\backends\imgui_impl_dx11.h">
+      <Filter>sources</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\AXC CORPORATION EXTERNAL\AXC CORPORATION EXTERNAL\examples\example_win32_directx11\Fonts.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="AXC-MEMORY\ArpitMem.h">
+      <Filter>AXC-MEMORY</Filter>
+    </ClInclude>
+    <ClInclude Include="AXC-MEMORY\AXC-MEMORY.h">
+      <Filter>AXC-MEMORY</Filter>
+    </ClInclude>
+    <ClInclude Include="FONTS\FONTS.h">
+      <Filter>FONTS</Filter>
+    </ClInclude>
+    <ClInclude Include="Auth\auth.hpp">
+      <Filter>Auth</Filter>
+    </ClInclude>
+    <ClInclude Include="Auth\skStr.h">
+      <Filter>Auth</Filter>
+    </ClInclude>
+    <ClInclude Include="DLLInjection.h">
+      <Filter>AXC-MEMORY</Filter>
+    </ClInclude>
+    <ClInclude Include="Custom_Checkbox.h" />
+    <ClInclude Include="AXCBrutalMem.h">
+      <Filter>AXC-MEMORY</Filter>
+    </ClInclude>
+    <ClInclude Include="CrackProtection.h">
+      <Filter>AXC-SECURITY</Filter>
+    </ClInclude>
+    <ClInclude Include="obfusheader.h" />
+    <ClInclude Include="AXC-MEMORY\Sniper.h">
+      <Filter>AXC-MEMORY</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\imgui.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_demo.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_draw.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_widgets.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\backends\imgui_impl_win32.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\backends\imgui_impl_dx11.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_tables.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\README.txt" />
+    <None Include="..\..\misc\debuggers\imgui.natvis">
+      <Filter>imgui</Filter>
+    </None>
+    <None Include="..\..\misc\debuggers\imgui.natstepfilter">
+      <Filter>imgui</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="Auth\libcurl.lib">
+      <Filter>Auth</Filter>
+    </Library>
+    <Library Include="Auth\library_x64.lib">
+      <Filter>Auth</Filter>
+    </Library>
+  </ItemGroup>
+</Project>
