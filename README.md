@@ -46,6 +46,6 @@ This project is intended for **educational, research, and authorized testing pur
 ## ⭐ Support
 
 If you find the project useful, consider giving the repository a ⭐ and contributing improvements.
-CopyRight By AXC CORPORATION.
+CopyRight By AXC CORPORATION.(Modification Accepted)
 Co-authored-by: @Anmol-exe <anmolggs22@gmail.com>
 
