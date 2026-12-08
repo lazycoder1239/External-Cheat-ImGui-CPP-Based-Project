@@ -39,7 +39,7 @@ A powerful **external ImGui-based C++ project** built for efficient process inte
 
 The source code is provided so developers can study the architecture, modify the interface, add functionality, optimize performance, and adapt the project for their own **authorized development and testing environments**.
 
-## ⚠️ Disclaimer
+## ⚠️ Disclaimer!
 
 This project is intended for **educational, research, and authorized testing purposes only**. Do not use it to interfere with software, systems, or processes that you do not own or have permission to test.
 
